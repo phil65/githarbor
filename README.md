@@ -1,5 +1,17 @@
 # GitHarbor
 
+> [!WARNING]
+> **This repository is archived and superseded by [`githarbor-rs`](https://github.com/phil65/githarbor-rs).**
+>
+> `githarbor-rs` is a unified async Rust rewrite with native bindings for **Python**
+> ([`githarbor-rs` on PyPI](https://pypi.org/project/githarbor-rs/)), **Rust**
+> ([`githarbor`](https://crates.io/crates/githarbor)), **TypeScript / Bun** (`napi-rs`), and a
+> standalone **CLI & MCP server** ([`githarbor-cli`](https://crates.io/crates/githarbor-cli)),
+> covering GitHub, GitLab, Gitea / Forgejo / Codeberg, and pure-Rust local `gix` workspaces.
+>
+> Please migrate to [`githarbor-rs`](https://github.com/phil65/githarbor-rs) for all future
+> development, bug fixes, and features.
+
 [![PyPI License](https://img.shields.io/pypi/l/githarbor.svg)](https://pypi.org/project/githarbor/)
 [![Package status](https://img.shields.io/pypi/status/githarbor.svg)](https://pypi.org/project/githarbor/)
 [![Monthly downloads](https://img.shields.io/pypi/dm/githarbor.svg)](https://pypi.org/project/githarbor/)
